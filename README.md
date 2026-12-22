@@ -94,14 +94,24 @@ These are technologies I have worked with in projects and am continuing to learn
 | From Idea to Architecture — Dec 5, 2026 | Microservices, C4 architecture, APIs, security and scalability |
 | From Release to Reliable Operations — Dec 19, 2026 | Release governance, AI-assisted DevOps, Kubernetes, observability and reliability |
 
+
 ### InternsElite — AI & ML Intern | June 2026
-- Worked on AI/ML applications in healthcare and agriculture using Python and deep learning tools.
+
+- Worked on AI/ML applications addressing real-world problems in healthcare and agriculture.
+- Used Python, TensorFlow, Keras and OpenCV for deep learning and computer vision applications.
+- Gained practical experience in integrating AI models with applications using FastAPI and Streamlit.
 
 ### AIMER Society — AI & Cybersecurity Intern | May 2026
-- Gained exposure to AI and cybersecurity concepts.
+
+- Explored fundamental concepts of Artificial Intelligence and Cybersecurity.
+- Gained exposure to network security, vulnerability assessment and common security threats.
+- Developed an understanding of security risks, data protection and responsible AI practices.
 
 ### AIMER Society — AI & Deep Learning Intern | June 2025
-- Worked on deep learning concepts and practical AI applications.
+
+- Explored Artificial Intelligence, neural networks and deep learning fundamentals.
+- Worked with Python and deep learning frameworks to develop practical AI applications.
+- Gained experience in data preprocessing, model training and performance evaluation.
 
 ## 📊 Hackathons & Activities
 
