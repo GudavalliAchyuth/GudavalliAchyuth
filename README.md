@@ -18,6 +18,8 @@ I'm interested in Artificial Intelligence, Machine Learning and Software Develop
 
 - Recognized among the Top 10 Performers during my first monthly performance review at Calibo AI Academy.
 - Participated in Manthan and Manthan 2.0 Hackathons.
+- Advanced to Round 2 of the Adobe Hackathon.
+- Shortlisted for Round 2 of India AI Open — Data Analyst (Gen AI), Build track.
 - Earned NCC A, B and C certificates.
 - Served as a student coordinator and class representative, and participated in robotics club activities.
 
@@ -77,12 +79,15 @@ These are technologies I have worked with in projects and am continuing to learn
 - Practiced data cleaning, transformation, exploratory data analysis and visualization using NumPy, Pandas, Matplotlib and Seaborn.
 - Learned ETL and ELT concepts, data pipelines, business intelligence and Power BI dashboard development.
 - Participated in DBIM teach-back sessions, business use case presentations and spreadsheet-based problem-solving activities.
+- Practiced Git and GitHub fundamentals, including version control, staging, commits, push and pull workflows.
 - Currently learning statistics, hypothesis testing and machine learning fundamentals.
 
 ### Industry Masterclasses & Professional Development
 
 | Session | Learning focus |
 |---|---|
+| Navigating the Evolving AI Job Market — Day 10 | Industry hiring trends, proof of work, portfolio building and professional networking |
+| Version Control with Git & GitHub — Session 1 | Version control fundamentals, centralized and distributed systems, Git stages and repository workflows |
 | From Idea to Business Outcome — Oct 10, 2026 | Business problems, requirements, MVP and success metrics |
 | Interview Preparation & Readiness — Oct 24, 2026 | Communication, recruiter expectations and presenting technical skills |
 | Engineering in the Real World — Nov 7, 2026 | Software engineering from problem to production |
@@ -105,6 +110,8 @@ These are technologies I have worked with in projects and am continuing to learn
 - **Campus Energy Use and Conservation Planning:** Data analysis and energy conservation recommendations.
 - **Banknote Review Prioritization:** Data cleaning, analysis and review-capacity planning.
 - **India AI Challenge:** Candidate ranking engine project.
+- **Adobe Hackathon:** Advanced to Round 2.
+- **India AI Open — December 2026:** Shortlisted for Round 2 in the Data Analyst (Gen AI) Build track.
 - **DBIM activities:** Teach-back sessions, business use case presentations and spreadsheet-based case studies.
 
 ## 📜 Selected Certifications
